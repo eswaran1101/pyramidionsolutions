@@ -1,0 +1,854 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+figure {
+  margin-bottom: 60px;
+}
+
+/* img tags */
+.imagesContainer {
+  width: 500px;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+  /* box-shadow: rgba(0, 0, 0, 0.2) 10px 10px 10px; */
+}
+
+/* .imagesContainer .fad_1 {
+  position: absolute;
+  left: 7%;
+  top: 20%;
+} */
+
+.imagesContainer img {
+  width: 500px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* images using CSS */
+.imageDiv {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-size: cover;
+}
+
+/* .image1 {
+      background-image: url(https://images.unsplash.com/photo-1520645521318-f03a712f0e67?ixlib=rb-0.3.5&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=400&fit=max&ixid=eyJhcHBfaWQiOjE0NTg5fQ&s=21f0bd18ed2ebff26ffaae0df3b0d842);
+  }
+
+  .image2 {
+      background-image: url(https://images.unsplash.com/photo-1530890289114-8385d3901f84?ixlib=rb-0.3.5&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=400&fit=max&ixid=eyJhcHBfaWQiOjE0NTg5fQ&s=e8802a19e3c337255fbb47ff6450dd65);
+  } */
+
+
+
+  /*  */
+/* animation styles */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 0;
+  }
+
+  60% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.fadeInClass {
+  animation-name: fadeIn;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+}
+
+/* font-family: 'Fugaz One', cursive; */
+body {
+  font-family: "Montserrat", sans-serif;
+  overflow-x: hidden;
+  background-color: #000;
+  padding: 0 50px 0 50px;
+}
+a,
+a:hover,
+a:focus,
+a:active {
+  text-decoration: none;
+  -webkit-transition-duration: 500ms;
+  transition-duration: 500ms;
+  outline: none;
+}
+li {
+  list-style: none;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+section {
+  width: 100%;
+  float: left;
+}
+.site_ticker {
+  width: 100%;
+  float: left;
+  padding: 15px 0;
+}
+.site_menu {
+  padding: 0;
+  width: 100%;
+  float: left;
+}
+.site_menu nav ul {
+  display: flex;
+}
+.site_menu nav ul li {
+  padding: 40px 40px;
+}
+.site_menu nav ul li:last-child {
+  padding-right: 0;
+}
+.site_menu nav ul li a {
+  text-transform: capitalize;
+  font-weight: bold;
+  font-size: 14px;
+  /* color: #fff; */
+  color: #0b0a0a;
+}
+
+.logo figure {
+  margin: 0;
+}
+.logo figure img {
+  width: 100%;
+}
+.site_menu {
+    background: #ffffff;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+.sign_up {
+  background: #fff;
+  padding: 10px;
+  border-radius: 50px;
+  color: #2c3d52 !important;
+  padding: 6px 18px !important;
+}
+
+/* Mobile Menu */
+.mobile_menu_wrapper {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 80%;
+  height: 100%;
+  background: #fff;
+  transition: all 600ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  z-index: 100000000;
+}
+.mobile_menu_wrapper ul.mobile_menu {
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+.mobile_menu_wrapper a figure img {
+  width: 45%;
+}
+.mobile_menu_wrapper ul.mobile_menu li {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+.mobile_menu_wrapper ul.mobile_menu li a {
+  padding: 0 15px;
+  color: #000;
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: bold;
+}
+.mobile_share ul {
+  display: flex;
+  margin-top: 35px;
+  align-items: center;
+  justify-content: center;
+}
+.mobile_share ul li {
+  margin: 0 10px;
+}
+.mobile_figure {
+  background: #113a71;
+  padding: 15px;
+}
+.mobile_menu_overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: none;
+  height: 100%;
+  z-index: 1000000;
+  background: rgba(0, 0, 0, 0.6);
+}
+.open_menu {
+  left: 0;
+  transition: all 600ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+.mob_head {
+  background-color: #113a71;
+  padding: 20px 0;
+}
+.hamburger i {
+  color: #fff;
+  font-size: 22px;
+}
+
+/* Responsive Starts Here */
+@media (min-width: 1200px) and (max-width: 2650px) {
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl {
+    max-width: 85% !important;
+  }
+  .container.container-dispora-child {
+    max-width: 70% !important;
+  }
+}
+
+@media (min-width: 0) and (max-width: 767px) {
+  .logo figure img {
+    width: 60%;
+  }
+  .hamburger {
+    float: right;
+  }
+}
+
+.sub_menu {
+  position: absolute;
+  bottom: inherit;
+  left: 0;
+  width: 130px;
+  background: #fff;
+  top: 0%;
+  opacity: 0;
+  visibility: hidden;
+  padding: 15px;
+  transition: 0.4s all linear;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+.sub_menu ul {
+  display: flex;
+  flex-direction: column;
+}
+.sub_menu ul li {
+  padding: 5px 0 0 0;
+}
+.sub_menu ul li:first-child {
+  padding: 0 !important;
+}
+.site_nav ul.main_ul li:hover .sub_menu {
+  opacity: 1;
+  visibility: visible;
+  top: 100%;
+  transition: 0.4s all linear;
+}
+.site_menu nav ul li a:hover .sub_menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+.active_menu {
+  float: left;
+  overflow: hidden;
+  font-family: Verdana;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  top: 10%;
+
+  -webkit-transform: scale(1, 1.05) translate3d(0, -20px, 0);
+  transform: scale(1, 1.05) translate3d(0, -20px, 0);
+  -webkit-transform-origin: bottom center;
+  transform-origin: bottom center;
+  transition: opacity 0.75s cubic-bezier(0.47, 0.42, 0, 0.99),
+    -webkit-transform 0.75s cubic-bezier(0.47, 0.42, 0, 0.99);
+  transition: transform 0.75s cubic-bezier(0.47, 0.42, 0, 0.99),
+    opacity 0.75s cubic-bezier(0.47, 0.42, 0, 0.99);
+  transition: transform 0.75s cubic-bezier(0.47, 0.42, 0, 0.99),
+    opacity 0.75s cubic-bezier(0.47, 0.42, 0, 0.99),
+    -webkit-transform 0.75s cubic-bezier(0.47, 0.42, 0, 0.99);
+}
+.dropdown-content a {
+  float: none;
+  color: black !important;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+.menu_hover ul li:hover .dropdown-content {
+  display: block;
+
+  -webkit-transform: scale(1, 1) translate3d(0, 0, 0);
+  transform: scale(1, 1) translate3d(0, 0, 0);
+  pointer-events: all;
+  transition: 0.4s all linear;
+}
+.dropdown-content a:hover {
+  background-color: #e4e4ec;
+  color: black;
+}
+.site_menu nav ul li:hover .active_menu i {
+  transform: rotate(180deg);
+  transition: all 0.6s;
+}
+
+.main-section{
+  border-radius: 50px;
+  background: #fff;
+}
+.banner_content{
+  padding: 50px 0;
+}
+.banner_content h3{
+  font-size: 24px;
+  color: #adadad;
+  font-weight: 600;
+}
+.banner_content h1{
+  font-size: 36px;
+  font-weight: 800;
+}
+.banner_content span{
+  color: #7cc6a5;
+}
+.banner_content ul li{
+  font-size: 22px;
+  color: #000;
+  padding: 10px 0;
+}
+.banner_content button{
+  padding: 14px;
+  margin-top: 30px;
+  border-radius: 30px;
+  background: #2c2c2c;
+  color: #fff;
+}
+ #myGallery {
+        position: relative;
+        width: 500px;
+        /* Set your image width */
+        height: 500px;
+        /* Set your image height */
+        /* background-image: url(../images/trikoin.png); */
+    }
+
+    #myGallery img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1;
+    }
+
+    #myGallery img.active {
+        z-index: 2
+    }
+    .fade_2{
+      display: none;
+    }
+
+
+    
+/* --------------Global Section Start ---------------- */
+.glb-cont{
+
+  padding: 3% 3% 3% 3%;
+  border-radius: 50px;
+  background: #212121; 
+
+}
+.acadmy-cnt-sec {
+  padding-bottom: 10%;
+}
+.glob-ht{
+  font-family: Unbounded;
+font-size: 24px;
+font-weight: 500;
+line-height: 30px;
+letter-spacing: 0em;
+text-align: left;
+color: #fff;
+}
+.titledv5 {
+  background-image: url(/images/small-line.png);
+  background-repeat: no-repeat;
+  background-position-y: 28%;
+  padding-bottom: 20px;
+  background-position-x: 95%;
+  width: 26%;
+}
+.brand-sec {
+  padding: 3% 0 3% 0;
+  text-align: center;
+}
+
+.brndrw{
+  align-items: center;
+  padding: 5% 0 5% 0;
+  border-bottom: 1px solid #D9D9D933;
+}
+.brndrw1{
+  align-items: center;
+  padding: 5% 0 5% 0;
+  
+}
+
+.bgline{
+  background-image: url(/images/Line.png);
+  background-repeat: no-repeat;
+}
+/* --------------Global Section End ---------------- */
+
+
+
+/* --------------------------- Who We Are Section Start ------------------------------------------- */
+
+
+.whoweare{
+  padding: 5%;
+}
+
+.righ-img{
+  text-align: center;
+  animation: fadeInAnimation ease 3s;
+}
+
+.woweare-content {
+  padding-right: 96px;
+}
+h2.whoweare-title {
+  font-family: Unbounded;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #fff;
+  padding-bottom: 20px;
+}
+.whoweare-para p{
+  font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 25px;
+letter-spacing: 0em;
+text-align: left;
+color: #fff;
+padding-bottom: 20px;
+}
+
+.col-md-7.whoearesec {
+  display: flex;
+  align-items: center;
+}
+/* --------------------------- Who We Are Section End ------------------------------------------- */
+
+
+
+/*--------------------------------------Projects Count start ------------------------ */
+
+.brnd-sec{
+
+  padding-bottom: 10%;
+}
+.prject-sec {
+  padding: 3% 3% 3% 10%;
+  border-radius: 78px;
+  background: #212121;
+  border: 1px solid #D9D9D933;
+  margin: 0px 5%;
+}
+
+h3.cunt-title{
+  font-family: Unbounded;
+font-size: 24px;
+font-weight: 400;
+line-height: 30px;
+letter-spacing: 0em;
+text-align: left;
+color: #93E3C0;
+
+}
+
+ul.prjct-cunt-sec li {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 35px;
+  text-align: center;
+}
+
+
+ul.prjct-cunt-sec li span {
+  color: #D4D4D4;
+  font-size: 20px;
+  font-weight: 100;
+}
+
+ul.prjct-cunt-sec {
+  list-style: none;
+  display: flex;
+  align-content: center;
+  justify-content: space-around;
+  align-items: center;
+}
+/*--------------------------------------Projects Count End ------------------------ */
+
+
+
+/*----------------------------acacdamy-sec Start----------------------  */
+
+
+.acdamy-sec{
+  padding: 5% 0 5% 0;
+  border-radius: 50px;
+  background: #212121; 
+  border: 1px solid #D9D9D933;
+}
+.acdamy-sec-title{
+  font-family: Unbounded;
+font-size: 35px;
+font-weight: 500;
+line-height: 30px;
+letter-spacing: 0em;
+text-align: left;
+color: #fff;
+padding-bottom: 20px;
+
+}
+.scdy-pra{
+  font-family: Inter;
+font-size: 18px;
+font-weight: 400;
+line-height: 30px;
+letter-spacing: 0em;
+text-align: left;
+color: #fff;
+padding-bottom: 20px;
+
+
+}
+.col-md-6.adny-fstclm {
+  /* padding-left: 179px; */
+  padding-right: 154px;
+  padding-left: 87px;
+}
+ul.adcmyulsec li {
+  color: #fff;
+  line-height: 35px;
+  display: flex;
+  align-items: center;
+  padding-bottom: 20px;
+}
+.admy-btn{
+
+  background-color: #ffffff00;
+  border: 1px solid #fff;
+  padding: 8px 8px 10px 27px;
+  color: #fff;
+  border-radius: 35px;
+  font-size: 17px;
+}
+img.btnimg {
+  margin-inline-start: 5px;
+}
+/*-------------------------------Acadamy Sec Enf-------------- */
+
+    
+/* ---------------How WE Work Section Start -------------------*/
+.wrk-sec{
+  background: #fff;
+  padding: 5%;
+  border-radius: 50px;
+
+}
+.titledv{
+  background-image: url(/images/Vector.png);
+  background-repeat: no-repeat;
+  background-position-x: 80px;
+  background-position-y: 27px;
+  padding-bottom: 20px;
+}
+h3.wewrk-title{
+  font-family: Unbounded;
+font-size: 30px;
+font-weight: 600;
+line-height: 30px;
+color: #000;
+}
+.wewrk-detail{
+  padding: 3% 0 8% 0;
+  column-gap: 20px;
+}
+.col.wewrk-data {
+  background: #93E3C1;
+  padding: 2%;
+  border-radius: 25px;
+}
+.img-cl{
+  text-align: right;
+}
+
+.wrk-cnt {
+  padding: 20% 8% 8% 8%;
+}
+p.wrk-sm-title {
+  font-size: 25px;
+  font-weight: 600;
+}
+p.wrk-sm-para {
+  font-size: 16px;
+  margin: 0px 59px 0 0;
+  line-height: 25px;
+  font-weight: 400;
+}
+.wewrk-datayel{
+  background:  #FFDA85;
+    padding: 2%;
+    border-radius: 25px;
+}
+.wewrk-dataorng{
+  background: #F9C6AA;
+
+    padding: 2%;
+    border-radius: 25px;
+}
+/* ---------------How WE Work Section Start------------------- */
+
+/* ---------------------Cater Section Start--------------- */
+.cater-sec {
+  padding: 3%;
+  /* background-color: #000; */
+  border: 2px solid #CFCFCF;
+  border-radius: 50px;
+}
+.col.catercl h3 {
+  font-size: 30px;
+  font-weight: 600 !important;
+}
+.cater-title {
+  padding-top: 20px;
+}
+p.cater-para {
+  padding-right: 150px;
+}
+.rwcnt{
+  max-width: 60%;
+}
+.rwcnt1{
+  max-width: 70%;
+}
+.ml-1 {
+  margin-left: -2.75rem!important;
+}
+.admy-btn-1{
+  background-color: #000;
+  border: 1px solid #00000000;
+  padding: 8px 8px 10px 27px;
+  color: #fbfbfb;
+  border-radius: 35px;
+  font-size: 17px;
+  margin-left: 40px;
+}
+
+/* ---------------------Cater Section End--------------- */
+
+
+/* Course Section Start */
+h3.how-wewrk-title {
+  color: #fff;
+  font-size: 35px;
+  font-weight: 600;
+}
+
+.titledv1 {
+  background-image: url(/images/small-line.png);
+  background-repeat: no-repeat;
+  background-position-x: 182px;
+  background-position-y: 30px;
+  padding-bottom: 20px;
+}
+
+.Course-section {
+  padding-top: 10%;
+  padding-bottom: 3%;
+}
+
+p.cowork.pt-3 {
+  color: #fff;
+  font-size: 17px;
+  width: 54%;
+}
+.area-course{
+  border: 1px solid;
+  border-radius: 25px;
+   background: #282828;
+   padding: 2% 2% 2% 2%;
+  
+}
+h3.course-title {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+}
+p.course-para {
+  color: #BBBBBB;
+
+}
+
+.course-ul ul li{
+
+  color: #f1f1f1;
+
+}
+/* Course Section Start */
+
+/* ------------Team Memeber Section Start----------- */
+
+p.cowork1 {
+  color: #fff;
+  font-size: 17px;
+  width: 59%;
+}
+.titledv2 {
+  background-image: url(/images/small-line.png);
+  background-repeat: no-repeat;
+  background-position-x: 210px;
+  background-position-y: 35px;
+  padding-bottom: 20px;
+}
+/* ------------Team Memeber Section End----------- */
+
+/*-----------------what we do section start------------- */
+
+.what-sec{
+  border: 1px solid #292929;
+  background: #292929;
+  padding: 3%;
+  border-radius: 25px;
+margin-bottom: 7%;
+}
+span.smtxt {
+  color: #999999;
+  font-size: 25px;
+}
+h3.how-wewrk-title1 {
+  padding-right: 41%;
+  color: #fff;
+  font-size: 35px;
+  font-weight: 600;
+}
+.titledv3 {
+  background-image: url(/images/small-line.png);
+  background-repeat: no-repeat;
+  background-position-x: 210px;
+  background-position-y: 165px;
+  padding-bottom: 20px;
+}
+/*-----------------what we do section End------------- */
+
+
+/* Carsoul start */
+.carosol{
+  background: #fff;
+  border-radius: 25px;
+  padding-top: 5%;
+}
+.caro-text.titledv3 {
+  text-align: center;
+}
+p.caro-para {
+  font-size: 25px;
+  font-weight: 600;
+}
+.caro-text h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+.titledv4 {
+  background-image: url(/images/small-line.png);
+  background-repeat: no-repeat;
+  background-position-y: 75%;
+  padding-bottom: 20px;
+  background-position-x: 61%;
+  text-align: center;
+}
+/* carsoul End */
+/* --------------Footer */
+
+.container-fulid.footer {
+  background: #000;
+  padding: 3% 0 3% 0;
+  text-align: center;
+}
+p.cpywight {
+  color: #fff;
+}
+a.cpywight {
+  color: #fff;
+}
+
+
+
+/* Media Query------------- */
+
+@media screen and (min-width: 480px) and (max-width:768px) {}
+@media screen and (max-width:768px) {
+
+  img {
+    max-width: 60%;
+    height: auto;
+  }
+
+  .imagesContainer {
+     width: 0px; 
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+    /* box-shadow: rgba(0, 0, 0, 0.2) 10px 10px 10px; */
+}
+}
+
+
